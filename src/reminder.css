@@ -1,4 +1,5 @@
-html, body { background: transparent; height: 100%; overflow: hidden; }
+/* :root (et pas html) : sinon le fond de styles.css l'emporte et les coins restent noirs. */
+:root, body { background: transparent; height: 100%; overflow: hidden; }
 .card {
   position: absolute; inset: 6px;
   background: var(--surface); border: 1px solid var(--line); border-radius: 16px;
@@ -11,7 +12,10 @@ html, body { background: transparent; height: 100%; overflow: hidden; }
 }
 .head { padding-inline-start: 20px; font-size: .8em; color: var(--muted); display: flex; justify-content: space-between; }
 .close { border: none; background: none; color: var(--muted); font-size: 1.1em; padding: 0 4px; line-height: 1; }
-.body { flex: 1; overflow: auto; margin-top: 6px; }
+/* Pas d'ascenseur tant que la fenêtre peut encore grandir (les voyelles
+   hébraïques débordent de quelques pixels et le feraient apparaître). */
+.body { flex: 1; min-height: 0; overflow: hidden; margin-top: 6px; }
+.card.scroll .body { overflow-y: auto; }
 .body .he { font-size: calc(1.3em * var(--he-scale)); margin-bottom: 4px; }
 .body .fr { white-space: pre-line; }
 .foot { display: flex; justify-content: space-between; align-items: center; font-size: .8em; color: var(--muted); margin-top: 6px; }

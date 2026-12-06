@@ -18,10 +18,10 @@ function render(r: Reminder) {
     <div class="card" role="status" aria-live="polite">
       <div class="head"><span>${esc(r.title ?? "BEKHOL")}</span>
         <button class="close" aria-label="${T.common.close}" title="${T.common.close}">✕</button></div>
-      <div class="body">
+      <div class="body"><div class="content">
         ${r.text_he ? `<div class="he" lang="he">${esc(r.text_he)}</div>` : ""}
         ${r.text ? `<div class="fr" dir="auto">${esc(r.text)}</div>` : ""}
-      </div>
+      </div></div>
       <div class="foot">
         <span>${esc(r.reference ?? "")}${r.is_excerpt ? T.common.excerpt : ""}</span>
         ${r.source_url ? `<button class="link" data-src>Sefaria ↗</button>` : ""}
@@ -31,17 +31,43 @@ function render(r: Reminder) {
   document.querySelector(".close")!.addEventListener("click", () => win.close());
   document.querySelector("[data-src]")?.addEventListener("click", () => openUrl(r.source_url!));
   if (r.sound) chime();
+  // Refait la mesure dès que le texte change de taille (police hébraïque
+  // chargée en retard, échelle appliquée après coup…).
+  observer?.disconnect();
+  observer = new ResizeObserver(() => fitHeight());
+  observer.observe(document.querySelector(".content")!);
   fitHeight();
   startCountdown(r.duration);
 }
 
-// La fenêtre prend la hauteur du texte (bordure de la carte comprise).
+let observer: ResizeObserver | undefined;
+let resizing = false;
+const SLACK = 6;
+
+// La fenêtre prend la hauteur du texte.
+// On mesure ce qui manque (ou dépasse) dans la page et on demande l'écart :
+// chaque redimensionnement relance la mesure jusqu'à ce que tout tienne.
 function fitHeight() {
-  const card = document.querySelector<HTMLElement>(".card")!;
+  const card = document.querySelector<HTMLElement>(".card");
+  if (!card || resizing) return;
   const body = card.querySelector<HTMLElement>(".body")!;
-  const extra = card.offsetHeight - body.clientHeight;
-  requestAnimationFrame(() => api.fitReminder(body.scrollHeight + extra + 14));
+  const content = card.querySelector<HTMLElement>(".content")!;
+  // + marge : voyelles et cantillation dépassent la boîte du texte.
+  const full = window.innerHeight + Math.ceil(content.getBoundingClientRect().height) - body.clientHeight + SLACK;
+  const delta = full - window.innerHeight;
+  if (delta <= 0) card.classList.remove("scroll");
+  if (Math.abs(delta) < 2) return;
+  resizing = true;
+  api.fitReminder(delta)
+    .then((changed) => {
+      resizing = false;
+      if (changed) requestAnimationFrame(fitHeight);
+      // Hauteur maximale atteinte : le texte restant défile.
+      else if (delta > 0) card.classList.add("scroll");
+    })
+    .catch(() => (resizing = false));
 }
+window.addEventListener("resize", () => fitHeight());
 
 // Fermeture automatique ; le survol suspend le compte à rebours.
 function startCountdown(seconds: number) {
@@ -63,7 +89,7 @@ function startCountdown(seconds: number) {
 api.getSettings().then((s) => {
   applyTheme(s.theme);
   applyHebrew(s);
-  document.fonts.ready.then(() => document.querySelector(".card") && fitHeight());
+  fitHeight();
 });
 api.appInfo().then((i) => {
   setLang(i.lang);

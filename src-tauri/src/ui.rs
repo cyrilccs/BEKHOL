@@ -193,15 +193,23 @@ fn open_reminder(app: &AppHandle, r: &Reminder) {
     }
 }
 
-/// La fenêtre de rappel s'ajuste à la hauteur de son texte, ancrée en bas à droite.
-pub fn fit_reminder(app: &AppHandle, height: f64) {
-    if let Some(w) = app.get_webview_window(REMINDER) {
-        let h = height.clamp(110.0, 560.0);
-        let _ = w.set_size(LogicalSize::new(REMINDER_WIDTH, h));
-        if let Ok(Some(m)) = w.current_monitor() {
-            place_bottom_right(&w, &m, 16.0);
-        }
+/// La fenêtre de rappel grandit (ou rétrécit) de `delta` pixels logiques,
+/// mesurés par la page elle-même : relatif à la taille réelle, donc juste
+/// quelle que soit l'échelle de l'écran. Ancrée en bas à droite.
+/// Renvoie `false` si la taille n'a pas changé (limite atteinte).
+pub fn fit_reminder(app: &AppHandle, delta: f64) -> bool {
+    let Some(w) = app.get_webview_window(REMINDER) else { return false };
+    let (Ok(size), Ok(scale)) = (w.inner_size(), w.scale_factor()) else { return false };
+    let current = f64::from(size.height) / scale;
+    let h = (current + delta).clamp(110.0, 560.0).round();
+    if (h - current).abs() < 1.0 {
+        return false;
     }
+    let _ = w.set_size(LogicalSize::new(REMINDER_WIDTH, h));
+    if let Ok(Some(m)) = w.current_monitor() {
+        place_bottom_right(&w, &m, 16.0);
+    }
+    true
 }
 
 pub fn show_now(app: &AppHandle) {

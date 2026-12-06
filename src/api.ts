@@ -51,7 +51,7 @@ export const api = {
   appInfo: () => invoke<AppInfo>("app_info"),
   resume: () => invoke<void>("resume"),
   previewReminder: (settings: Settings) => invoke<void>("preview_reminder", { settings }),
-  fitReminder: (height: number) => invoke<void>("fit_reminder", { height }),
+  fitReminder: (delta: number) => invoke<boolean>("fit_reminder", { delta }),
   getTehilim: () => invoke<{ last: number | null; favorites: number[] }>("get_tehilim"),
   setTehilim: (tehilim: { last: number | null; favorites: number[] }) => invoke<void>("set_tehilim", { tehilim }),
 };

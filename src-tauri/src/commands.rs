@@ -204,8 +204,8 @@ pub async fn preview_reminder(app: AppHandle, core: State<'_, Shared>, settings:
 }
 
 #[tauri::command]
-pub async fn fit_reminder(app: AppHandle, height: f64) {
-    ui::fit_reminder(&app, height);
+pub async fn fit_reminder(app: AppHandle, delta: f64) -> bool {
+    ui::fit_reminder(&app, delta)
 }
 
 #[derive(Serialize, serde::Deserialize)]
