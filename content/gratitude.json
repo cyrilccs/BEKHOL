@@ -1,0 +1,68 @@
+[
+  {
+    "id": "thanks-001",
+    "kind": "thanks",
+    "text": {
+      "en": "What can you thank Hashem for right now?",
+      "fr": "Pour quoi peux-tu remercier Hachem en cet instant ?",
+      "he": "על מה אפשר להודות לה׳ ברגע זה?"
+    },
+    "categories": [
+      "hakarat-hatov",
+      "toda"
+    ]
+  },
+  {
+    "id": "thanks-002",
+    "kind": "thanks",
+    "text": {
+      "en": "Thank You Hashem for something I usually take for granted.",
+      "fr": "Merci Hachem pour une chose que je considère habituellement comme acquise.",
+      "he": "תודה לך ה׳ על דבר שאני רגיל לראות כמובן מאליו."
+    },
+    "categories": [
+      "hakarat-hatov",
+      "toda"
+    ]
+  },
+  {
+    "id": "thanks-003",
+    "kind": "thanks",
+    "text": {
+      "en": "Thank You Hashem for the strength You give me to do my work.",
+      "fr": "Merci Hachem pour les forces que Tu me donnes pour accomplir mes tâches.",
+      "he": "תודה לך ה׳ על הכוחות שאתה נותן לי לבצע את משימותיי."
+    },
+    "categories": [
+      "hakarat-hatov",
+      "toda"
+    ]
+  },
+  {
+    "id": "thanks-004",
+    "kind": "thanks",
+    "text": {
+      "en": "Thank You Hashem for my family and for every opportunity to do good.",
+      "fr": "Merci Hachem pour ma famille et toutes les occasions de faire du bien.",
+      "he": "תודה לך ה׳ על משפחתי ועל כל הזדמנות לעשות טוב."
+    },
+    "categories": [
+      "hakarat-hatov",
+      "toda",
+      "hessed"
+    ]
+  },
+  {
+    "id": "thanks-005",
+    "kind": "thanks",
+    "text": {
+      "en": "Thank You Hashem for giving me the abilities, the strength and the opportunity to work.",
+      "fr": "Merci Hachem de me donner les capacités, les forces et la possibilité de travailler.",
+      "he": "תודה לך ה׳ על היכולות, הכוחות והאפשרות לעבוד."
+    },
+    "categories": [
+      "hakarat-hatov",
+      "parnassa"
+    ]
+  }
+]

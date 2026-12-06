@@ -1,0 +1,19 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Minimal permissions of the BEKHOL windows",
+  "windows": ["light", "reminder", "main"],
+  "permissions": [
+    "core:default",
+    "core:window:allow-start-dragging",
+    "core:window:allow-close",
+    {
+      "identifier": "opener:allow-open-url",
+      "allow": [
+        { "url": "https://www.sefaria.org/*" },
+        { "url": "https://github.com/cyrilccs/BEKHOL" },
+        { "url": "https://github.com/cyrilccs/BEKHOL/*" }
+      ]
+    }
+  ]
+}

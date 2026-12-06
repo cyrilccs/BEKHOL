@@ -1,0 +1,20 @@
+html, body { background: transparent; height: 100%; overflow: hidden; }
+.card {
+  position: absolute; inset: 6px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 16px;
+  box-shadow: 0 6px 24px rgba(0,0,0,.18);
+  padding: 14px 16px 12px; display: flex; flex-direction: column;
+}
+.card::before {
+  content: ""; position: absolute; inset-inline-start: 16px; top: 18px; width: 10px; height: 10px; border-radius: 50%;
+  background: radial-gradient(circle, #fffdf6, var(--gold) 70%); box-shadow: 0 0 10px var(--gold);
+}
+.head { padding-inline-start: 20px; font-size: .8em; color: var(--muted); display: flex; justify-content: space-between; }
+.close { border: none; background: none; color: var(--muted); font-size: 1.1em; padding: 0 4px; line-height: 1; }
+.body { flex: 1; overflow: auto; margin-top: 6px; }
+.body .he { font-size: calc(1.3em * var(--he-scale)); margin-bottom: 4px; }
+.body .fr { white-space: pre-line; }
+.foot { display: flex; justify-content: space-between; align-items: center; font-size: .8em; color: var(--muted); margin-top: 6px; }
+.bar { position: absolute; left: 16px; right: 16px; bottom: 6px; height: 2px; background: var(--gold); opacity: .5;
+  transform-origin: left; }
+[dir="rtl"] .bar { transform-origin: right; }

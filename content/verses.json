@@ -1,0 +1,243 @@
+[
+  {
+    "id": "verse-001",
+    "kind": "verse",
+    "title": {
+      "en": "Bechol Derachecha",
+      "fr": "Bekhol Derakhekha",
+      "he": "בכל דרכיך"
+    },
+    "text_he": "בְּכָל־דְּרָכֶיךָ דָעֵהוּ וְהוּא יְיַשֵּׁר אֹרְחֹתֶיךָ",
+    "text": {
+      "en": "In all your ways know Him, and He will make your paths straight.",
+      "fr": "Dans toutes tes voies, connais-Le, et Il rendra droits tes chemins."
+    },
+    "reference": {
+      "en": "Proverbs 3:6",
+      "fr": "Michlé 3:6",
+      "he": "משלי ג, ו"
+    },
+    "source_url": "https://www.sefaria.org/Proverbs.3.6",
+    "categories": [
+      "kavana"
+    ],
+    "is_excerpt": false
+  },
+  {
+    "id": "verse-002",
+    "kind": "verse",
+    "title": {
+      "en": "Shiviti",
+      "fr": "Chiviti",
+      "he": "שויתי"
+    },
+    "text_he": "שִׁוִּיתִי ה׳ לְנֶגְדִּי תָמִיד",
+    "text": {
+      "en": "I have set Hashem before me always.",
+      "fr": "Je place Hachem constamment devant moi."
+    },
+    "reference": {
+      "en": "Psalms 16:8",
+      "fr": "Téhilim 16:8",
+      "he": "תהלים טז, ח"
+    },
+    "source_url": "https://www.sefaria.org/Psalms.16.8",
+    "categories": [
+      "emouna"
+    ],
+    "is_excerpt": true
+  },
+  {
+    "id": "verse-003",
+    "kind": "verse",
+    "title": {
+      "en": "Hodu",
+      "fr": "Hodou",
+      "he": "הודו"
+    },
+    "text_he": "הוֹדוּ לַה׳ כִּי־טוֹב כִּי לְעוֹלָם חַסְדּוֹ",
+    "text": {
+      "en": "Give thanks to Hashem, for He is good; His kindness endures forever.",
+      "fr": "Remerciez Hachem, car Il est bon, car éternelle est Sa bonté."
+    },
+    "reference": {
+      "en": "Psalms 118:1",
+      "fr": "Téhilim 118:1",
+      "he": "תהלים קיח, א"
+    },
+    "source_url": "https://www.sefaria.org/Psalms.118.1",
+    "categories": [
+      "hakarat-hatov"
+    ],
+    "is_excerpt": false
+  },
+  {
+    "id": "verse-004",
+    "kind": "verse",
+    "title": {
+      "en": "Ivdu",
+      "fr": "Ivdou",
+      "he": "עבדו"
+    },
+    "text_he": "עִבְדוּ אֶת־ה׳ בְּשִׂמְחָה",
+    "text": {
+      "en": "Serve Hashem with joy.",
+      "fr": "Servez Hachem dans la joie."
+    },
+    "reference": {
+      "en": "Psalms 100:2",
+      "fr": "Téhilim 100:2",
+      "he": "תהלים ק, ב"
+    },
+    "source_url": "https://www.sefaria.org/Psalms.100.2",
+    "categories": [
+      "simha"
+    ],
+    "is_excerpt": true
+  },
+  {
+    "id": "verse-005",
+    "kind": "verse",
+    "title": {
+      "en": "Ezri",
+      "fr": "Ezri",
+      "he": "עזרי"
+    },
+    "text_he": "עֶזְרִי מֵעִם ה׳ עֹשֵׂה שָׁמַיִם וָאָרֶץ",
+    "text": {
+      "en": "My help comes from Hashem, Maker of heaven and earth.",
+      "fr": "Mon secours vient d'Hachem, Créateur du ciel et de la terre."
+    },
+    "reference": {
+      "en": "Psalms 121:2",
+      "fr": "Téhilim 121:2",
+      "he": "תהלים קכא, ב"
+    },
+    "source_url": "https://www.sefaria.org/Psalms.121.2",
+    "categories": [
+      "bitahon"
+    ],
+    "is_excerpt": false
+  },
+  {
+    "id": "verse-006",
+    "kind": "verse",
+    "title": {
+      "en": "Hashlech",
+      "fr": "Hachlekh",
+      "he": "השלך"
+    },
+    "text_he": "הַשְׁלֵךְ עַל־ה׳ יְהָבְךָ וְהוּא יְכַלְכְּלֶךָ",
+    "text": {
+      "en": "Cast your burden upon Hashem, and He will sustain you.",
+      "fr": "Confie ton fardeau à Hachem et Il te soutiendra."
+    },
+    "reference": {
+      "en": "Psalms 55:23",
+      "fr": "Téhilim 55:23",
+      "he": "תהלים נה, כג"
+    },
+    "source_url": "https://www.sefaria.org/Psalms.55.23",
+    "categories": [
+      "bitahon"
+    ],
+    "is_excerpt": true
+  },
+  {
+    "id": "verse-007",
+    "kind": "verse",
+    "title": {
+      "en": "Gol",
+      "fr": "Gol",
+      "he": "גול"
+    },
+    "text_he": "גּוֹל עַל־ה׳ דַּרְכֶּךָ וּבְטַח עָלָיו וְהוּא יַעֲשֶׂה",
+    "text": {
+      "en": "Commit your way to Hashem; trust in Him, and He will act.",
+      "fr": "Confie ton chemin à Hachem, aie confiance en Lui et Il agira."
+    },
+    "reference": {
+      "en": "Psalms 37:5",
+      "fr": "Téhilim 37:5",
+      "he": "תהלים לז, ה"
+    },
+    "source_url": "https://www.sefaria.org/Psalms.37.5",
+    "categories": [
+      "bitahon"
+    ],
+    "is_excerpt": false
+  },
+  {
+    "id": "verse-008",
+    "kind": "verse",
+    "title": {
+      "en": "Pote'ach",
+      "fr": "Potéah",
+      "he": "פותח"
+    },
+    "text_he": "פּוֹתֵחַ אֶת־יָדֶךָ וּמַשְׂבִּיעַ לְכָל־חַי רָצוֹן",
+    "text": {
+      "en": "You open Your hand and satisfy every living thing.",
+      "fr": "Tu ouvres Ta main et rassasies tout être vivant."
+    },
+    "reference": {
+      "en": "Psalms 145:16",
+      "fr": "Téhilim 145:16",
+      "he": "תהלים קמה, טז"
+    },
+    "source_url": "https://www.sefaria.org/Psalms.145.16",
+    "categories": [
+      "parnassa"
+    ],
+    "is_excerpt": false
+  },
+  {
+    "id": "verse-009",
+    "kind": "verse",
+    "title": {
+      "en": "Ko'ach",
+      "fr": "Koah",
+      "he": "כח"
+    },
+    "text_he": "כִּי הוּא הַנֹּתֵן לְךָ כֹּחַ לַעֲשׂוֹת חָיִל",
+    "text": {
+      "en": "For it is He who gives you the strength to succeed.",
+      "fr": "Car c'est Lui qui te donne la force de réussir."
+    },
+    "reference": {
+      "en": "Deuteronomy 8:18",
+      "fr": "Devarim 8:18",
+      "he": "דברים ח, יח"
+    },
+    "source_url": "https://www.sefaria.org/Deuteronomy.8.18",
+    "categories": [
+      "hakarat-hatov",
+      "parnassa"
+    ],
+    "is_excerpt": true
+  },
+  {
+    "id": "verse-010",
+    "kind": "verse",
+    "title": {
+      "en": "Ma'aseh Yadeinu",
+      "fr": "Maassé Yadénou",
+      "he": "מעשה ידינו"
+    },
+    "text_he": "וּמַעֲשֵׂה יָדֵינוּ כּוֹנְנָה עָלֵינוּ וּמַעֲשֵׂה יָדֵינוּ כּוֹנְנֵהוּ",
+    "text": {
+      "en": "Establish the work of our hands for us; establish the work of our hands.",
+      "fr": "Affermis pour nous l'œuvre de nos mains, affermis l'œuvre de nos mains."
+    },
+    "reference": {
+      "en": "Psalms 90:17",
+      "fr": "Téhilim 90:17",
+      "he": "תהלים צ, יז"
+    },
+    "source_url": "https://www.sefaria.org/Psalms.90.17",
+    "categories": [
+      "parnassa"
+    ],
+    "is_excerpt": true
+  }
+]

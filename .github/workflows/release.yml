@@ -1,0 +1,60 @@
+# Builds the installers and attaches them to a draft GitHub release.
+# Trigger: push a tag such as v0.2.0 (git tag v0.2.0 && git push origin v0.2.0),
+# or run it by hand from the Actions tab. Review the draft, then publish it.
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - platform: windows-latest
+            args: ""
+          - platform: macos-latest
+            # One .dmg for both Apple Silicon and Intel Macs.
+            args: "--target universal-apple-darwin --bundles app,dmg"
+    runs-on: ${{ matrix.platform }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: ${{ matrix.platform == 'macos-latest' && 'aarch64-apple-darwin,x86_64-apple-darwin' || '' }}
+
+      - uses: swatinem/rust-cache@v2
+        with:
+          workspaces: "src-tauri -> target"
+
+      - run: npm ci
+
+      - name: Engine tests
+        run: cargo test --manifest-path src-tauri/Cargo.toml
+
+      - uses: tauri-apps/tauri-action@v0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          tagName: v__VERSION__
+          releaseName: BEKHOL v__VERSION__
+          releaseBody: |
+            **Windows**: download `BEKHOL_x.y.z_x64-setup.exe` and run it.
+            **macOS** (Apple Silicon and Intel): download the `.dmg`, then drag BEKHOL into Applications.
+
+            The installers are not code-signed yet: see the README, section “Installation”, for the one-time warning to accept.
+          releaseDraft: true
+          prerelease: false
+          args: ${{ matrix.args }}

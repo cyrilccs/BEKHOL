@@ -1,0 +1,53 @@
+:root {
+  --gold: #D4AF69; --gold-light: #F4DDA3;
+  --bg: #FAF8F3; --surface: #FFFFFF; --text: #252525; --muted: #6f6a60; --line: #e8e2d4;
+  --accent-text: #8a6a2a;
+  --radius: 12px;
+  --font: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, sans-serif;
+  /* Remplacée selon le choix de l'utilisateur (src/hebrew.ts). */
+  --font-he: "Frank Ruhl Libre", "David", serif;
+  --he-scale: 1;
+  color-scheme: light dark;
+  font-family: var(--font); color: var(--text); background: var(--bg);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1c1b19; --surface: #252525; --text: #f1ece2; --muted: #A0A0A0; --line: #3a3833; --accent-text: #e3c98f;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1c1b19; --surface: #252525; --text: #f1ece2; --muted: #A0A0A0; --line: #3a3833; --accent-text: #e3c98f;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-size: 15px; line-height: 1.55; }
+h1, h2, h3 { font-weight: 600; line-height: 1.25; margin: 0 0 .6em; }
+h1 { font-size: 1.5rem; } h2 { font-size: 1.15rem; } h3 { font-size: 1rem; }
+p { margin: 0 0 .8em; }
+a { color: var(--accent-text); }
+.he { font-family: var(--font-he); direction: rtl; unicode-bidi: isolate; font-size: calc(1.45em * var(--he-scale)); line-height: 1.75; }
+.muted { color: var(--muted); font-size: .9em; }
+.tag { display: inline-block; font-size: .78em; padding: 1px 8px; border-radius: 99px; border: 1px solid var(--line); color: var(--muted); margin: 0 0 4px; margin-inline-end: 4px; }
+
+button, .btn {
+  font: inherit; font-size: .92em; border-radius: 8px; padding: 6px 14px; cursor: pointer;
+  border: 1px solid var(--line); background: var(--surface); color: var(--text);
+}
+button:hover { border-color: var(--gold); }
+button.primary { background: var(--gold); border-color: var(--gold); color: #252525; font-weight: 600; }
+button.primary:hover { filter: brightness(1.05); }
+button.link { border: none; background: none; color: var(--accent-text); padding: 4px 6px; }
+button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, [tabindex]:focus-visible {
+  outline: 2px solid var(--gold); outline-offset: 2px;
+}
+input, select, textarea {
+  font: inherit; color: var(--text); background: var(--surface);
+  border: 1px solid var(--line); border-radius: 8px; padding: 6px 8px;
+}
+textarea { width: 100%; resize: vertical; }
+input[type="checkbox"], input[type="radio"] { accent-color: var(--gold); }
+.row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 16px; }
+@media (prefers-reduced-motion: no-preference) {
+  .fade { animation: fade .4s ease both; }
+  @keyframes fade { from { opacity: 0; transform: translateY(4px); } }
+}

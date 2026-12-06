@@ -1,0 +1,39 @@
+{
+  "prompt": {
+    "en": "Why am I doing what I am doing?",
+    "fr": "Pourquoi suis-je en train de faire ce que je fais ?",
+    "he": "למה אני עושה את מה שאני עושה?"
+  },
+  "options": {
+    "en": [
+      "Taking care of my family.",
+      "Fulfilling Mitzvot.",
+      "Doing Chesed.",
+      "Earning my Parnasah honestly.",
+      "Helping others.",
+      "Working on my Middot.",
+      "Acting Leshem Shamayim.",
+      "Using the abilities Hashem has given me."
+    ],
+    "fr": [
+      "Prendre soin de ma Michpaha.",
+      "Accomplir des Mitsvot.",
+      "Faire du Hessed.",
+      "Gagner ma Parnassa honnêtement.",
+      "Aider les autres.",
+      "Développer mes Midot.",
+      "Agir Lechem Chamayim.",
+      "Utiliser les capacités qu'Hachem m'a données."
+    ],
+    "he": [
+      "לדאוג למשפחתי.",
+      "לקיים מצוות.",
+      "לעשות חסד.",
+      "להרוויח את פרנסתי ביושר.",
+      "לעזור לאחרים.",
+      "לעבוד על המידות שלי.",
+      "לפעול לשם שמים.",
+      "להשתמש ביכולות שה׳ נתן לי."
+    ]
+  }
+}

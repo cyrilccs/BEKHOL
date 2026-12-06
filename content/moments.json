@@ -1,0 +1,67 @@
+{
+  "morning": {
+    "text": {
+      "en": "Ribbono shel Olam, thank You for giving me a new day and the opportunity to work.\n\nMay my work be Leshem Shamayim.\n\nMay it allow me to take care of my family, to fulfill Mitzvot and to do Ma'asim Tovim.\n\nHelp me act today with honesty, patience, Emunah and Bitachon.",
+      "fr": "Ribono Chel Olam, merci de me donner une nouvelle journée et la possibilité de travailler.\n\nQue mon travail soit Lechem Chamayim.\n\nQu'il me permette de prendre soin de ma famille, d'accomplir des Mitsvot et de faire des Maassim Tovim.\n\nAide-moi à agir aujourd'hui avec honnêteté, patience, Emouna et Bitahon.",
+      "he": "רבונו של עולם, תודה שנתת לי יום חדש ואת האפשרות לעבוד.\n\nשתהיה עבודתי לשם שמים.\n\nשתאפשר לי לדאוג למשפחתי, לקיים מצוות ולעשות מעשים טובים.\n\nעזור לי לפעול היום ביושר, בסבלנות, באמונה ובביטחון."
+    }
+  },
+  "moments": [
+    {
+      "id": "moment-work",
+      "time": "10:00",
+      "label": {
+        "en": "During work",
+        "fr": "Pendant le travail",
+        "he": "בזמן העבודה"
+      },
+      "text": {
+        "en": "Thank You Hashem for giving me the abilities, the strength and the opportunity to work.",
+        "fr": "Merci Hachem de me donner les capacités, les forces et la possibilité de travailler.",
+        "he": "תודה לך ה׳ על היכולות, הכוחות והאפשרות לעבוד."
+      }
+    },
+    {
+      "id": "moment-lunch",
+      "time": "12:30",
+      "label": {
+        "en": "Before lunch",
+        "fr": "Avant le déjeuner",
+        "he": "לפני ארוחת הצהריים"
+      },
+      "text": {
+        "en": "Thank You Hashem for the food and for all the kindness You grant me.",
+        "fr": "Merci Hachem pour la nourriture et toutes les bontés que Tu m'accordes.",
+        "he": "תודה לך ה׳ על המזון ועל כל החסדים שאתה גומל עמי."
+      }
+    },
+    {
+      "id": "moment-afternoon",
+      "time": "14:00",
+      "label": {
+        "en": "Early afternoon",
+        "fr": "Début d'après-midi",
+        "he": "תחילת אחר הצהריים"
+      },
+      "text": {
+        "en": "May the rest of my day be Leshem Shamayim. Help me keep in mind the true purpose of my actions.",
+        "fr": "Que la suite de ma journée soit Lechem Chamayim. Aide-moi à garder à l'esprit le véritable but de mes actions.",
+        "he": "שיהיה המשך יומי לשם שמים. עזור לי לזכור את התכלית האמיתית של מעשיי."
+      }
+    },
+    {
+      "id": "moment-evening",
+      "time": "18:00",
+      "label": {
+        "en": "End of the day",
+        "fr": "Fin de journée",
+        "he": "סוף היום"
+      },
+      "text": {
+        "en": "Thank You Hashem for this day, for the successes, the lessons and the opportunities to do good that You gave me.",
+        "fr": "Merci Hachem pour cette journée, pour les réussites, les apprentissages et les occasions de faire du bien que Tu m'as données.",
+        "he": "תודה לך ה׳ על היום הזה, על ההצלחות, על מה שלמדתי ועל ההזדמנויות לעשות טוב שנתת לי."
+      }
+    }
+  ]
+}
