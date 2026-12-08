@@ -21,6 +21,8 @@ chrono = { version = "0.4", default-features = false, features = ["clock", "serd
 sys-locale = "0.3"
 
 [target.'cfg(windows)'.dependencies]
+# Version Microsoft Store (MSIX) : démarrage automatique et notifications.
+windows = { version = "0.62", features = ["ApplicationModel", "Data_Xml_Dom", "UI_Notifications"] }
 windows-sys = { version = "0.61", features = [
   "Win32_Foundation",
   "Win32_System_SystemInformation",

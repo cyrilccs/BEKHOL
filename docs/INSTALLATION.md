@@ -63,6 +63,20 @@ on GitHub's machines, and attaches them to a **draft** release:
    (or run the workflow by hand from the *Actions* tab).
 3. When the workflow is done, review the draft on the *Releases* page and publish it.
 
+## Microsoft Store package (MSIX)
+
+Microsoft signs Store packages itself, so there is no certificate to buy and no SmartScreen warning.
+It needs the Windows SDK (`makeappx.exe`). The Store identity is already set in the script; a fork
+must pass its own (`-IdentityName`, `-Publisher`, `-PublisherDisplayName`).
+
+```powershell
+powershell -ExecutionPolicy Bypass -File src-tauri/msix/build.ps1
+```
+
+Upload the result, `src-tauri/target/release/bundle/msix/BEKHOL_<version>_x64.msix`, to Partner Center.
+The package version is the app version with its first number raised by one (0.1.1 → 1.1.1.0),
+because the Store refuses versions starting with 0.
+
 ## Local data
 
 | File | Content |

@@ -10,7 +10,6 @@ use tauri::menu::{Menu, MenuItem, PredefinedMenuItem, Submenu};
 use tauri::tray::{TrayIconBuilder, TrayIconEvent};
 use crate::model::Settings;
 use tauri::{AppHandle, Emitter, LogicalSize, Manager, Monitor, PhysicalPosition, Runtime, WebviewUrl, WebviewWindow, WebviewWindowBuilder};
-use tauri_plugin_notification::NotificationExt;
 
 pub const LIGHT: &str = "light";
 pub const REMINDER: &str = "reminder";
@@ -145,7 +144,7 @@ pub fn present_with(app: &AppHandle, mut r: Reminder, s: &Settings, manual: bool
     if modes.system {
         let body = r.text.clone().or(r.text_he.clone()).unwrap_or_default();
         let title = r.title.clone().unwrap_or_else(|| crate::brand::APP_NAME.into());
-        let _ = app.notification().builder().title(title).body(body).show();
+        crate::platform::notify(app, &title, &body);
     }
     if show_text {
         app.state::<Shared>().lock().unwrap().current = Some(r.clone());

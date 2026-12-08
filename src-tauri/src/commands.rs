@@ -4,10 +4,9 @@ use crate::content::{self, KavanaFile, Pick};
 use crate::engine::{Reminder, Shared};
 use crate::i18n::{self, t};
 use crate::model::{Content, Settings};
-use crate::ui;
+use crate::{platform, ui};
 use serde::Serialize;
 use tauri::{AppHandle, Manager, State, WebviewWindow};
-use tauri_plugin_autostart::ManagerExt;
 
 type R<T> = Result<T, String>;
 
@@ -42,11 +41,7 @@ fn apply_settings(app: &AppHandle, core: &Shared, mut settings: Settings) -> R<(
         c.lang()
     };
     // Démarrage automatique (§21 étape 7) : uniquement s'il change.
-    let auto = app.autolaunch();
-    if auto.is_enabled().unwrap_or(false) != settings.auto_start {
-        let res = if settings.auto_start { auto.enable() } else { auto.disable() };
-        res.map_err(|e| format!("{} : {e}", t(lang, "err_autostart")))?;
-    }
+    platform::set_autostart(app, settings.auto_start).map_err(|e| format!("{} : {e}", t(lang, "err_autostart")))?;
     ui::ensure_light(app);
     Ok(())
 }

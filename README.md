@@ -33,6 +33,20 @@ the everyday (*Chol*) into something holy (*Kodesh*).
 It was designed to stay out of the way: it never steals the keyboard, stays silent
 during presentations and full-screen apps, and uses very little memory.
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/pasuk.png" alt="A Pasuk in Hebrew with its English translation" width="49%" />
+  <img src="docs/screenshots/tehillim.png" alt="Choosing a chapter of Tehillim by number or theme" width="49%" />
+</p>
+<p align="center">
+  <img src="docs/screenshots/settings.png" alt="Settings: language, startup and reminder style" width="49%" />
+  <img src="docs/screenshots/about.png" alt="About BEKHOL" width="49%" />
+</p>
+<p align="center">
+  <img src="docs/screenshots/menu.png" alt="The floating light and its menu" width="260" />
+</p>
+
 ## Features
 
 ### The floating light

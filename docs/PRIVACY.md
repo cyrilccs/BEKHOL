@@ -5,6 +5,8 @@
   or a Sefaria link.
 - All data stays on your computer, in `%APPDATA%\org.bekhol.app` (Windows) or
   `~/Library/Application Support/org.bekhol.app` (macOS).
+  The Microsoft Store version keeps it in its own private app folder, which Windows deletes
+  when you uninstall BEKHOL.
 - Presence detection (Windows): BEKHOL only reads **the time since the last keyboard/mouse
   action** (`GetLastInputInfo`), whether the session is locked, and Windows'
   “full screen / presentation” flag. No keystroke, no content and no application name is ever

@@ -9,6 +9,7 @@ mod i18n;
 mod model;
 mod monitor;
 mod morning;
+mod platform;
 mod scheduler;
 mod store;
 mod ui;
@@ -42,11 +43,8 @@ fn main() {
             if !onboarded {
                 ui::open_main(&handle, "onboarding");
             }
-            // Réenregistre le démarrage automatique avec le chemin actuel de
-            // l'exécutable (après installation, mise à jour ou déplacement).
             if auto_start && !cfg!(debug_assertions) {
-                use tauri_plugin_autostart::ManagerExt;
-                let _ = app.autolaunch().enable();
+                platform::refresh_autostart(&handle);
             }
             engine::spawn(handle);
             Ok(())
