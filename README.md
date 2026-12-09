@@ -118,7 +118,10 @@ To uninstall: *Settings → Apps → BEKHOL → Uninstall*.
 
 ### macOS 11+ (Apple Silicon and Intel)
 1. Download the `.dmg`, open it, and drag **BEKHOL** into **Applications**.
-2. The app is not notarized by Apple yet. The first time, macOS will refuse to open it:
+   - **Apple Silicon (M1 and later)**: take `BEKHOL_x.y.z_aarch64.dmg`, signed with an Apple
+     Developer ID.
+   - **Intel**: take `BEKHOL_x.y.z_universal.dmg` (ad-hoc signed only).
+2. If macOS refuses to open it the first time (unsigned universal build):
    go to **System Settings → Privacy & Security**, scroll down and click **Open Anyway**.
    (On macOS 14 and earlier you can also right-click the app → **Open**.)
 

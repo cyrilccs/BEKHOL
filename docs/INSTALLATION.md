@@ -16,8 +16,9 @@ delete it by hand if needed.
 
 ### macOS 11+
 
-Open the `.dmg` and drag BEKHOL into Applications. The app is ad-hoc signed but not notarized:
-on first launch, open **System Settings → Privacy & Security** and click **Open Anyway**.
+Open the `.dmg` and drag BEKHOL into Applications. On Apple Silicon, prefer
+`BEKHOL_x.y.z_aarch64.dmg`, signed with an Apple Developer ID. The `universal` build (Intel)
+is ad-hoc signed only and not notarized: on first launch, open **System Settings → Privacy & Security** and click **Open Anyway**.
 
 If macOS says the app “is damaged”, remove the download quarantine once:
 
