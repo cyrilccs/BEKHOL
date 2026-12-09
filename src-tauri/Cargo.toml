@@ -1,6 +1,6 @@
 [package]
 name = "bekhol"
-version = "0.1.1"
+version = "0.1.2"
 description = "BEKHOL — a small light to remember Hashem throughout the day"
 edition = "2021"
 license = "MIT"

@@ -9,7 +9,8 @@ nav a[aria-current="page"] { background: color-mix(in srgb, var(--gold) 22%, tra
 nav .sep { height: 1px; background: var(--line); margin: 8px 6px; }
 main { overflow-y: auto; overflow-x: hidden; padding: 28px 36px 40px; min-width: 0; }
 main > section { max-width: 720px; }
-body.focus { grid-template-columns: 1fr; }
+/* Plus précis que body.main, y compris dans la règle des petites fenêtres plus bas. */
+body.main.focus { grid-template-columns: 1fr; }
 body.focus nav { display: none; }
 
 .reading { text-align: center; padding: 36px 8px; }
